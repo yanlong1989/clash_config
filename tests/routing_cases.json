@@ -35,7 +35,7 @@
   {"name": "环回 IPv4", "ip": "127.0.0.1", "expected_policy": "DIRECT"},
   {"name": "私网 IPv6", "ip": "fd00::1", "expected_policy": "DIRECT"},
   {"name": "环回 IPv6", "ip": "::1", "expected_policy": "DIRECT"},
-  {"name": "中国 IPv4", "ip": "1.0.1.1", "expected_policy": "🎯 全球直连"},
+  {"name": "中国 IPv4", "ip": "223.5.5.5", "expected_policy": "🎯 全球直连"},
   {"name": "中国 IPv6（Loyal 2001:250::/30）", "ip": "2001:250::1", "expected_policy": "🎯 全球直连"},
   {"name": "普通 Bing 保持独立分组", "domain": "www.bing.com", "expected_policy": "Ⓜ️ 微软Bing"},
   {"name": "普通 Microsoft 保持独立分组", "domain": "www.microsoft.com", "expected_policy": "Ⓜ️ 微软服务"},
